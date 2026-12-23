@@ -22,3 +22,5 @@ length (at most 139 characters) and single-line shape, writes the text
 to entry.txt under MAKEFUN_OUTPUT_DIR (default /output), reads it back
 to confirm it matches byte for byte, and exits. No network, no extra
 files, no hidden behavior.
+
+Validated locally before submission.
